@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MediCenter_Consola/1.0.0": {
+        "runtime": {
+          "MediCenter_Consola.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MediCenter_Consola/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

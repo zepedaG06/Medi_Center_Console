@@ -1,0 +1,15 @@
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\bin\Debug\net8.0\MediCenter_Consola.exe
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\bin\Debug\net8.0\MediCenter_Consola.deps.json
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\bin\Debug\net8.0\MediCenter_Consola.runtimeconfig.json
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\bin\Debug\net8.0\MediCenter_Consola.dll
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\bin\Debug\net8.0\MediCenter_Consola.pdb
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\obj\Debug\net8.0\MediCenter_Consola.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\obj\Debug\net8.0\MediCenter_Consola.AssemblyInfoInputs.cache
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\obj\Debug\net8.0\MediCenter_Consola.AssemblyInfo.cs
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\obj\Debug\net8.0\MediCenter_Consola.csproj.CoreCompileInputs.cache
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\obj\Debug\net8.0\MediCenter_Consola.sourcelink.json
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\obj\Debug\net8.0\MediCenter_Consola.dll
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\obj\Debug\net8.0\refint\MediCenter_Consola.dll
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\obj\Debug\net8.0\MediCenter_Consola.pdb
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\obj\Debug\net8.0\MediCenter_Consola.genruntimeconfig.cache
+C:\Users\Casa\source\repos\MediCenter_Consola\MediCenter_Consola\obj\Debug\net8.0\ref\MediCenter_Consola.dll
